@@ -1,0 +1,331 @@
+{
+  "size": 64,
+  "specificity_target": 0.9,
+  "split": "val",
+  "seeds": {
+    "0": {
+      "checkpoint": "judge_seed0.pt",
+      "sha256": "a4bfd6a6ee8085de7c138182869457fd759af7505e90df8f6b45b6a8682d3356",
+      "val_auc": {
+        "atelectasis": 0.786035533848291,
+        "cardiomegaly": 0.8951382563682182,
+        "effusion": 0.8753355766444894,
+        "infiltration": 0.6950946265697625,
+        "mass": 0.8341875023598262,
+        "nodule": 0.720207312860245,
+        "pneumonia": 0.7372473444119046,
+        "pneumothorax": 0.8638226895984712,
+        "consolidation": 0.805147013011611,
+        "edema": 0.9052007895453308,
+        "emphysema": 0.8483572808310571,
+        "fibrosis": 0.7896994655542462,
+        "pleural": 0.7891400773812887,
+        "hernia": 0.8539792885851564
+      },
+      "threshold": {
+        "atelectasis": 0.24147948622703552,
+        "cardiomegaly": 0.05891723558306694,
+        "effusion": 0.23662109673023224,
+        "infiltration": 0.267333984375,
+        "mass": 0.08132324367761612,
+        "nodule": 0.08819580078125,
+        "pneumonia": 0.0232391357421875,
+        "pneumothorax": 0.10992431640625,
+        "consolidation": 0.11376953125,
+        "edema": 0.0472412109375,
+        "emphysema": 0.038909912109375,
+        "fibrosis": 0.022247314453125,
+        "pleural": 0.0631103515625,
+        "hernia": 0.004398345947265625
+      },
+      "sensitivity": {
+        "atelectasis": 0.4092940125111707,
+        "cardiomegaly": 0.6875,
+        "effusion": 0.6308049535603715,
+        "infiltration": 0.3012884043607532,
+        "mass": 0.5984,
+        "nodule": 0.3376835236541599,
+        "pneumonia": 0.38345864661654133,
+        "pneumothorax": 0.625,
+        "consolidation": 0.4228187919463087,
+        "edema": 0.69,
+        "emphysema": 0.6009615384615384,
+        "fibrosis": 0.4457831325301205,
+        "pleural": 0.4489247311827957,
+        "hernia": 0.5609756097560976
+      },
+      "judge_pos_rate_val": {
+        "atelectasis": 0.1308494518228006,
+        "cardiomegaly": 0.11257687850967109,
+        "effusion": 0.16115518317140565,
+        "infiltration": 0.13610838755682325,
+        "mass": 0.1278188786879401,
+        "nodule": 0.11266601301363757,
+        "pneumonia": 0.10330689009715661,
+        "pneumothorax": 0.12345128799358232,
+        "consolidation": 0.11275514751760407,
+        "edema": 0.11043765041447544,
+        "emphysema": 0.10927890186291113,
+        "fibrosis": 0.10491131116855335,
+        "pleural": 0.11150726446207326,
+        "hernia": 0.10134593100989393
+      },
+      "pairs": {
+        "cardiomegaly+effusion": {
+          "n_val_both_labels": 90,
+          "J_real": 0.17777777777777778,
+          "J_real_ci95": [
+            0.10226692949907236,
+            0.2604279891304348
+          ],
+          "judge_pos_rate_A": 0.11257687850967109,
+          "judge_pos_rate_A_ci95": [
+            0.10669400124788306,
+            0.11854889027542562
+          ],
+          "judge_pos_rate_B": 0.16115518317140565,
+          "judge_pos_rate_B_ci95": [
+            0.15438096086995276,
+            0.16792940547285853
+          ],
+          "independence_baseline_pA_pB": 0.018142347477091123
+        },
+        "effusion+edema": {
+          "n_val_both_labels": 53,
+          "J_real": 0.4528301886792453,
+          "J_real_ci95": [
+            0.3220187651331719,
+            0.5869884910485934
+          ],
+          "judge_pos_rate_A": 0.16115518317140565,
+          "judge_pos_rate_A_ci95": [
+            0.15447009537391923,
+            0.16864248150459044
+          ],
+          "judge_pos_rate_B": 0.11043765041447544,
+          "judge_pos_rate_B_ci95": [
+            0.10499821730992066,
+            0.11649879668419645
+          ],
+          "independence_baseline_pA_pB": 0.017797599781564453
+        }
+      }
+    },
+    "1": {
+      "checkpoint": "judge_seed1.pt",
+      "sha256": "34a1ba9a439679ad07426ddb73471b8625e19bb75fd34dee2872643922c38819",
+      "val_auc": {
+        "atelectasis": 0.7949024057901768,
+        "cardiomegaly": 0.9023340012751616,
+        "effusion": 0.874687657983777,
+        "infiltration": 0.693092996635325,
+        "mass": 0.8366964696998302,
+        "nodule": 0.7248122657648,
+        "pneumonia": 0.756783940728603,
+        "pneumothorax": 0.8658093164159426,
+        "consolidation": 0.8202847551569193,
+        "edema": 0.9052547871857699,
+        "emphysema": 0.836733196873057,
+        "fibrosis": 0.7759134793039888,
+        "pleural": 0.7906856461972043,
+        "hernia": 0.8628687011507796
+      },
+      "threshold": {
+        "atelectasis": 0.266357421875,
+        "cardiomegaly": 0.070068359375,
+        "effusion": 0.33447265625,
+        "infiltration": 0.32421875,
+        "mass": 0.1121826171875,
+        "nodule": 0.113067626953125,
+        "pneumonia": 0.030303955078125,
+        "pneumothorax": 0.1014404296875,
+        "consolidation": 0.12432861328125,
+        "edema": 0.047698974609375,
+        "emphysema": 0.0379638671875,
+        "fibrosis": 0.03533935546875,
+        "pleural": 0.04742431640625,
+        "hernia": 0.0038394927978515625
+      },
+      "sensitivity": {
+        "atelectasis": 0.4164432529043789,
+        "cardiomegaly": 0.6708333333333333,
+        "effusion": 0.5952012383900929,
+        "infiltration": 0.2844400396432111,
+        "mass": 0.5968,
+        "nodule": 0.3898858075040783,
+        "pneumonia": 0.39849624060150374,
+        "pneumothorax": 0.6170634920634921,
+        "consolidation": 0.43847874720357943,
+        "edema": 0.72,
+        "emphysema": 0.5913461538461539,
+        "fibrosis": 0.41566265060240964,
+        "pleural": 0.44623655913978494,
+        "hernia": 0.6097560975609756
+      },
+      "judge_pos_rate_val": {
+        "atelectasis": 0.13147339335056601,
+        "cardiomegaly": 0.1119529369819057,
+        "effusion": 0.15678759247704788,
+        "infiltration": 0.13298867991799626,
+        "mass": 0.12746234067207415,
+        "nodule": 0.11587485515643106,
+        "pneumonia": 0.10357429360905607,
+        "pneumothorax": 0.12300561547374989,
+        "consolidation": 0.11346822354933594,
+        "edema": 0.11088332293430787,
+        "emphysema": 0.10910063285497816,
+        "fibrosis": 0.10464390765665389,
+        "pleural": 0.1113289954541403,
+        "hernia": 0.1015242000178269
+      },
+      "pairs": {
+        "cardiomegaly+effusion": {
+          "n_val_both_labels": 90,
+          "J_real": 0.05555555555555555,
+          "J_real_ci95": [
+            0.011627906976744186,
+            0.10870103314679293
+          ],
+          "judge_pos_rate_A": 0.1119529369819057,
+          "judge_pos_rate_A_ci95": [
+            0.10624832872805062,
+            0.11747927622782779
+          ],
+          "judge_pos_rate_B": 0.15678759247704788,
+          "judge_pos_rate_B_ci95": [
+            0.15028077368749443,
+            0.16400748729833317
+          ],
+          "independence_baseline_pA_pB": 0.017552831460127653
+        },
+        "effusion+edema": {
+          "n_val_both_labels": 53,
+          "J_real": 0.4528301886792453,
+          "J_real_ci95": [
+            0.3181818181818182,
+            0.5853868797308662
+          ],
+          "judge_pos_rate_A": 0.15678759247704788,
+          "judge_pos_rate_A_ci95": [
+            0.149835101167662,
+            0.16338577413316696
+          ],
+          "judge_pos_rate_B": 0.11088332293430787,
+          "judge_pos_rate_B_ci95": [
+            0.10500044567251983,
+            0.1167662001960959
+          ],
+          "independence_baseline_pA_pB": 0.01738512924872516
+        }
+      }
+    },
+    "2": {
+      "checkpoint": "judge_seed2.pt",
+      "sha256": "ef275656852700b71092b22ffd8880186da7de9747d17d4716a34d1b3cbf3b76",
+      "val_auc": {
+        "atelectasis": 0.7933193533830595,
+        "cardiomegaly": 0.8893394966147494,
+        "effusion": 0.8684061606382942,
+        "infiltration": 0.6954479298313871,
+        "mass": 0.834455654143855,
+        "nodule": 0.7286096330711263,
+        "pneumonia": 0.7375603450263761,
+        "pneumothorax": 0.8515175840129177,
+        "consolidation": 0.796855568874811,
+        "edema": 0.8988553861511934,
+        "emphysema": 0.838497822107962,
+        "fibrosis": 0.7986206110972434,
+        "pleural": 0.7838474985898682,
+        "hernia": 0.8798871040240195
+      },
+      "threshold": {
+        "atelectasis": 0.26806640625,
+        "cardiomegaly": 0.047943115234375,
+        "effusion": 0.2530273497104645,
+        "infiltration": 0.35986328125,
+        "mass": 0.10278930515050888,
+        "nodule": 0.13677978515625,
+        "pneumonia": 0.0328369140625,
+        "pneumothorax": 0.05567627027630806,
+        "consolidation": 0.10577392578125,
+        "edema": 0.05999145656824112,
+        "emphysema": 0.02508544921875,
+        "fibrosis": 0.02594604529440403,
+        "pleural": 0.05882568284869194,
+        "hernia": 0.0055999755859375
+      },
+      "sensitivity": {
+        "atelectasis": 0.4164432529043789,
+        "cardiomegaly": 0.6833333333333333,
+        "effusion": 0.608359133126935,
+        "infiltration": 0.2923686818632309,
+        "mass": 0.5792,
+        "nodule": 0.37520391517128876,
+        "pneumonia": 0.39097744360902253,
+        "pneumothorax": 0.5813492063492064,
+        "consolidation": 0.40492170022371365,
+        "edema": 0.71,
+        "emphysema": 0.6057692307692307,
+        "fibrosis": 0.4457831325301205,
+        "pleural": 0.47043010752688175,
+        "hernia": 0.7073170731707317
+      },
+      "judge_pos_rate_val": {
+        "atelectasis": 0.13138425884659952,
+        "cardiomegaly": 0.11239860950173812,
+        "effusion": 0.15857028255637756,
+        "infiltration": 0.1345039664854265,
+        "mass": 0.12674926464034228,
+        "nodule": 0.11507264462073269,
+        "pneumonia": 0.1033960246011231,
+        "pneumothorax": 0.12166859791425261,
+        "consolidation": 0.11204207148587218,
+        "edema": 0.11088332293430787,
+        "emphysema": 0.10927890186291113,
+        "fibrosis": 0.1051787146804528,
+        "pleural": 0.11230947499777164,
+        "hernia": 0.10205900704162581
+      },
+      "pairs": {
+        "cardiomegaly+effusion": {
+          "n_val_both_labels": 90,
+          "J_real": 0.16666666666666666,
+          "J_real_ci95": [
+            0.09721102150537635,
+            0.25
+          ],
+          "judge_pos_rate_A": 0.11239860950173812,
+          "judge_pos_rate_A_ci95": [
+            0.10687227025581603,
+            0.11792717711025938
+          ],
+          "judge_pos_rate_B": 0.15857028255637756,
+          "judge_pos_rate_B_ci95": [
+            0.1517938318923255,
+            0.16499019520456368
+          ],
+          "independence_baseline_pA_pB": 0.01782307926763456
+        },
+        "effusion+edema": {
+          "n_val_both_labels": 53,
+          "J_real": 0.3584905660377358,
+          "J_real_ci95": [
+            0.23333333333333334,
+            0.5
+          ],
+          "judge_pos_rate_A": 0.15857028255637756,
+          "judge_pos_rate_A_ci95": [
+            0.15223950441215794,
+            0.16516846421249667
+          ],
+          "judge_pos_rate_B": 0.11088332293430787,
+          "judge_pos_rate_B_ci95": [
+            0.10437204741955612,
+            0.11667706569212942
+          ],
+          "independence_baseline_pA_pB": 0.01758279984848326
+        }
+      }
+    }
+  }
+}
