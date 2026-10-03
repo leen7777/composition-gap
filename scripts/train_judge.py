@@ -83,7 +83,7 @@ def main():
         if m > best:
             best = m
             torch.save(model.state_dict(), ROOT / f"checkpoints/judge_s{a.size}_seed{a.seed}.pt")
-            np.savetxt(ROOT / f"results/judge_auc_seed{a.seed}.csv", aucs, delimiter=",")
+            np.savetxt(ROOT / f"results/judge_s{a.size}_seed{a.seed}.csv", aucs, delimiter=",")
             print(f"  saved (best so far)", flush=True)
     print(f"DONE seed={a.seed} best mean val AUC {best:.4f}")
 

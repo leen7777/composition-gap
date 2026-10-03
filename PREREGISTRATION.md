@@ -71,14 +71,22 @@ Atelectasis fails. Published models at full resolution report roughly 0.81 for t
 0.791 at 64 pixels is close to the field's own ceiling rather than a training failure. The
 threshold is nonetheless not being lowered.
 
-**Pending test, declared before its result is known.** One judge is being trained at 128x128
-(job 29902, submitted 2 Oct). The decision rule, fixed now:
+**128x128 test, declared before its result was known.** One judge was trained at
+128x128 (job 29902, submitted 2 Oct, seed 0). The decision rule, fixed in advance:
 
-- If atelectasis reaches AUD >= 0.82 at 128, the whole project moves to 128x128. The judge is
-  retrained at 128 with three seeds, re-frozen, and atelectasis is reinstated.
-- If it does not, the project stays at 64x64 and atelectasis is dropped.
+- If atelectasis reached AUC >= 0.82 at 128, the whole project would move to
+  128x128, the judge would be retrained at 128 with three seeds and re-frozen,
+  and atelectasis would be reinstated.
+- If it did not, the project would stay at 64x64 and atelectasis would be dropped.
 
-No other outcome of that run changes any decision.
+**Result (3 Oct):** atelectasis AUC 0.802 at 128 (mean val AUC over 14 findings
+0.8241), below 0.82. The project therefore stays at 64x64 and atelectasis is
+dropped, as pre-specified. The 128px judge is not used. This is the application
+of a pre-registered rule, not a deviation.
+
+Note: the best epoch is selected on validation AUC, so reported validation AUCs
+are slightly optimistic. Validation AUC peaked early and declined in later epochs
+(overfitting) at both 64px and 128px.
 
 ## 5. Pair selection
 
