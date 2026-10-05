@@ -202,3 +202,28 @@ Logged with date and reason. Deviating is allowed; deviating silently is not.
 - **2026-10-02** — Intended low endpoint changed from atelectasis+edema to effusion+edema. Reason:
   15 validation images, and lift 0.95, meaning that pair co-occurs slightly less than chance and
   sits awkwardly on a rarity axis.
+
+
+  ## Amendment 1 (5 Oct 2026, written before any image was generated)
+
+Clarifications to Sections 6-8; no other section changes.
+
+- Base rate in Gate 2 = the judge's both-finding rate on unconditional samples
+  (generator conditioned on its learned null vector), J_uncond.
+- Gate 2 is evaluated separately for each of the three frozen judges. A pair passes
+  if it passes for at least 2 of the 3 judges. All three judges' results are reported.
+- Generator configuration, identical for the control and every withheld model:
+  UNet width 64 (channels 64/128/256/256), 40,000 steps, batch 128, AdamW lr 2e-4,
+  EMA 0.999, 10% condition dropout, DDPM training, DDIM sampling with 100 steps,
+  2,000 samples per condition.
+- Guidance scale w is chosen once, on the full-data control only, from {1, 2, 3},
+  as the value maximising mean J_AB over the two pairs and three judges, and is then
+  fixed for all models. No withheld model is used to choose it.
+
+  ## Amendment 2 (5 Oct 2026, after control evaluation, before any withheld model)
+
+Gate 2 evaluated on the full-data control (seed 0), 2,000 samples per condition.
+Guidance scale w=3.0 selected by the rule in Amendment 1 (highest mean J_AB over
+2 pairs x 3 judges; results in results/eval_full_s0_*). Both pairs pass Gate 2
+for all three judges at w=2 and w=3. w=3.0 is fixed for all models.
+Note: at w=3, R_seen > 1 for all pairs and judges (guidance exaggerates judged features).
