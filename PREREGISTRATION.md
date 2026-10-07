@@ -227,3 +227,12 @@ Guidance scale w=3.0 selected by the rule in Amendment 1 (highest mean J_AB over
 2 pairs x 3 judges; results in results/eval_full_s0_*). Both pairs pass Gate 2
 for all three judges at w=2 and w=3. w=3.0 is fixed for all models.
 Note: at w=3, R_seen > 1 for all pairs and judges (guidance exaggerates judged features).
+
+## Amendment 3 (6 Oct 2026, written before any withheld-model evaluation was read)
+
+Primary outcome (Section 8) is computed separately for each of the three frozen judges,
+for each pair, with each withheld seed compared to the full-data control of the same seed.
+RQ1 is supported for a pair if, for at least 2 of the 3 judges, Delta > 0 in all 3 seeds
+and the per-seed 95% interval excludes 0. Results for all judges and seeds are reported
+whatever the outcome. The random-ablation control (741 random images removed) is reported
+alongside as the reference for data-size effects. Delta_pair is compared with Delta_random.
