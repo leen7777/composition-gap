@@ -1,0 +1,13 @@
+index,pair,judge,seeds,n_delta_positive,n_ci_excludes_0,judge_qualifies
+real,cardiomegaly+effusion,0,3,0,0,False
+real,cardiomegaly+effusion,1,3,0,0,False
+real,cardiomegaly+effusion,2,3,2,0,False
+real,effusion+edema,0,3,3,3,True
+real,effusion+edema,1,3,3,2,False
+real,effusion+edema,2,3,3,2,False
+gen,cardiomegaly+effusion,0,3,0,0,False
+gen,cardiomegaly+effusion,1,3,0,0,False
+gen,cardiomegaly+effusion,2,3,1,0,False
+gen,effusion+edema,0,3,3,2,False
+gen,effusion+edema,1,3,2,1,False
+gen,effusion+edema,2,3,3,2,False

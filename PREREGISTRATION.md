@@ -236,3 +236,15 @@ RQ1 is supported for a pair if, for at least 2 of the 3 judges, Delta > 0 in all
 and the per-seed 95% interval excludes 0. Results for all judges and seeds are reported
 whatever the outcome. The random-ablation control (741 random images removed) is reported
 alongside as the reference for data-size effects. Delta_pair is compared with Delta_random.
+
+
+## Results freeze (7 Oct 2026)
+
+All training and evaluation complete: 2 pairs x 3 seeds x {control, withheld,
+random-ablation}, 3 frozen judges, w=3.0, 2,000 samples per condition.
+Aggregate table in results/final_table.txt, tagged results-freeze-2026-10-07.
+Primary outcome under Amendment 3: RQ1 not supported for either pair.
+cardiomegaly+effusion, 0 of 3 judges qualify. effusion+edema, 1 of 3 judges
+qualify (judge 0, 3/3 seeds; judges 1 and 2, 2/3 seeds each, seed 1 failing in both).
+Delta positive in 9 of 9 effusion+edema rows; random-ablation Delta near zero
+(-1.3 to +0.9). No analysis decisions were changed after this table was read.

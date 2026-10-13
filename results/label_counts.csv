@@ -1,0 +1,7 @@
+run,seed,n_images,n_images_lost,atelectasis_kept,atelectasis_lost,cardiomegaly_kept,cardiomegaly_lost,effusion_kept,effusion_lost,infiltration_kept,infiltration_lost,mass_kept,mass_lost,nodule_kept,nodule_lost,pneumonia_kept,pneumonia_lost,pneumothorax_kept,pneumothorax_lost,consolidation_kept,consolidation_lost,edema_kept,edema_lost,emphysema_kept,emphysema_lost,fibrosis_kept,fibrosis_lost,pleural_kept,pleural_lost,hernia_kept,hernia_lost
+full,all,78468,0,7996,0,1950,0,9261,0,13914,0,3988,0,4375,0,978,0,3705,0,3263,0,1690,0,1799,0,1158,0,2279,0,144,0
+withheld:cardiomegaly+effusion,all,77727,741,7845,151,1209,741,8520,741,13703,211,3936,52,4330,45,969,9,3688,17,3195,68,1648,42,1778,21,1135,23,2222,57,143,1
+withheld:effusion+edema,all,78031,437,7928,68,1908,42,8824,437,13722,192,3951,37,4347,28,928,50,3697,8,3225,38,1253,437,1795,4,1155,3,2262,17,141,3
+random:741,0,77727,741,7918,78,1930,20,9182,79,13771,143,3960,28,4333,42,965,13,3671,34,3222,41,1673,17,1785,14,1148,10,2255,24,144,0
+random:741,1,77727,741,7929,67,1932,18,9184,77,13790,124,3953,35,4342,33,970,8,3662,43,3229,34,1669,21,1774,25,1144,14,2256,23,142,2
+random:741,2,77727,741,7921,75,1932,18,9168,93,13791,123,3949,39,4338,37,969,9,3666,39,3232,31,1672,18,1787,12,1150,8,2260,19,143,1
