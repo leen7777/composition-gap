@@ -1,0 +1,109 @@
+{
+  "dry_run": false,
+  "entries": [
+    {
+      "dataset": "ChestMNIST",
+      "family": "DDPM U-Net",
+      "config": "w=3, 100 DDIM steps",
+      "pair": [
+        "cardiomegaly",
+        "effusion"
+      ],
+      "seed": 0,
+      "n": 16,
+      "guidance": 3.0,
+      "steps": 100,
+      "conditions": {
+        "control": {
+          "joint_rate_majority": 0.6875,
+          "joint_rate_per_judge": [
+            0.75,
+            0.625,
+            0.8125
+          ],
+          "rate_A_per_judge": [
+            1.0,
+            0.875,
+            0.9375
+          ],
+          "rate_B_per_judge": [
+            0.75,
+            0.75,
+            0.8125
+          ]
+        },
+        "withheld": {
+          "joint_rate_majority": 0.6875,
+          "joint_rate_per_judge": [
+            0.625,
+            0.625,
+            0.75
+          ],
+          "rate_A_per_judge": [
+            0.6875,
+            0.75,
+            0.8125
+          ],
+          "rate_B_per_judge": [
+            0.875,
+            0.8125,
+            0.875
+          ]
+        }
+      },
+      "file": "ChestMNIST__cardiomegaly-effusion__seed0__w3.png"
+    },
+    {
+      "dataset": "ChestMNIST",
+      "family": "DDPM U-Net",
+      "config": "w=3, 100 DDIM steps",
+      "pair": [
+        "effusion",
+        "edema"
+      ],
+      "seed": 0,
+      "n": 16,
+      "guidance": 3.0,
+      "steps": 100,
+      "conditions": {
+        "control": {
+          "joint_rate_majority": 0.8125,
+          "joint_rate_per_judge": [
+            0.8125,
+            0.6875,
+            0.75
+          ],
+          "rate_A_per_judge": [
+            0.9375,
+            0.8125,
+            0.875
+          ],
+          "rate_B_per_judge": [
+            0.8125,
+            0.875,
+            0.875
+          ]
+        },
+        "withheld": {
+          "joint_rate_majority": 0.75,
+          "joint_rate_per_judge": [
+            0.75,
+            0.625,
+            0.6875
+          ],
+          "rate_A_per_judge": [
+            0.875,
+            0.8125,
+            0.75
+          ],
+          "rate_B_per_judge": [
+            0.75,
+            0.75,
+            0.75
+          ]
+        }
+      },
+      "file": "ChestMNIST__effusion-edema__seed0__w3.png"
+    }
+  ]
+}
