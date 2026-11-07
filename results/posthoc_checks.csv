@@ -1,0 +1,143 @@
+section,item,computed,quoted_in_paper
+1_table1_neither,test cardiomegaly+effusion: mean of classifiers,1.9319999999999997,1.5
+1_table1_neither,test cardiomegaly+effusion: median,2.102,
+1_table1_neither,test cardiomegaly+effusion: pooled rates,1.9375313560973713,
+1_table1_neither,test effusion+edema: mean of classifiers,2.5069999999999997,2.2
+1_table1_neither,test effusion+edema: median,2.405,
+1_table1_neither,test effusion+edema: pooled rates,2.512327839557726,
+1_table1_neither,test effusion+pneumothorax: mean of classifiers,1.953,2.0
+1_table1_neither,test effusion+pneumothorax: median,1.914,
+1_table1_neither,test effusion+pneumothorax: pooled rates,1.9533045316665134,
+1_table1_neither,test effusion+emphysema: mean of classifiers,1.1353333333333333,0.9
+1_table1_neither,test effusion+emphysema: median,1.112,
+1_table1_neither,test effusion+emphysema: pooled rates,1.145325280311224,
+1_table1_neither,test pneumothorax+emphysema: mean of classifiers,4.4013333333333335,4.7
+1_table1_neither,test pneumothorax+emphysema: median,4.443,
+1_table1_neither,test pneumothorax+emphysema: pooled rates,4.405952005575476,
+1_table1_neither,val cardiomegaly+effusion: mean of classifiers,1.813,1.5
+1_table1_neither,val cardiomegaly+effusion: median,1.914,
+1_table1_neither,val cardiomegaly+effusion: pooled rates,1.8142307861934035,
+1_table1_neither,val effusion+edema: mean of classifiers,2.389,2.2
+1_table1_neither,val effusion+edema: median,2.249,
+1_table1_neither,val effusion+edema: pooled rates,2.3914471695586146,
+1_table1_neither,val effusion+pneumothorax: mean of classifiers,2.1043333333333334,2.0
+1_table1_neither,val effusion+pneumothorax: median,2.03,
+1_table1_neither,val effusion+pneumothorax: pooled rates,2.104206308410513,
+1_table1_neither,val effusion+emphysema: mean of classifiers,1.1743333333333335,0.9
+1_table1_neither,val effusion+emphysema: median,1.039,
+1_table1_neither,val effusion+emphysema: pooled rates,1.178237256930155,
+1_table1_neither,val pneumothorax+emphysema: mean of classifiers,4.752,4.7
+1_table1_neither,val pneumothorax+emphysema: median,4.67,
+1_table1_neither,val pneumothorax+emphysema: pooled rates,4.749664636293514,
+0_check,rows: withheld / random,18/18,18/18
+0_check,effusion+edema eq2 control mean (recomputed),1.0295063179356503,1.030
+1b_eq1_denominator,"implied p_A*p_B, classifier 0",0.018142347477091123,
+1b_eq1_denominator,"implied p_A*p_B, classifier 1",0.017552831460127653,
+1b_eq1_denominator,"implied p_A*p_B, classifier 2",0.01782307926763456,
+1b_eq1_denominator,"baseline_pApB_val in test_pair_rates.csv, classifier 0",0.002464,
+1b_eq1_denominator,"baseline_pApB_val in test_pair_rates.csv, classifier 1",0.002464,
+1b_eq1_denominator,"baseline_pApB_val in test_pair_rates.csv, classifier 2",0.002464,
+2_sensitivity,cardiomegaly+effusion eq2: mean half-width,0.045005555555555556,
+2_sensitivity,cardiomegaly+effusion eq2: half-width / control,0.05049133088165025,
+2_sensitivity,cardiomegaly+effusion eq2 5% deficit: per row,0.4923915349365682,
+2_sensitivity,"cardiomegaly+effusion eq2 5% deficit: criterion, classifiers correlated",0.11938004386889774,
+2_sensitivity,"cardiomegaly+effusion eq2 5% deficit: criterion, classifiers independent",0.03935207257986667,
+2_sensitivity,cardiomegaly+effusion eq2 10% deficit: per row,0.9726879658093085,
+2_sensitivity,"cardiomegaly+effusion eq2 10% deficit: criterion, classifiers correlated",0.9202813657270774,
+2_sensitivity,"cardiomegaly+effusion eq2 10% deficit: criterion, classifiers independent",0.9819480515605133,
+2_sensitivity,cardiomegaly+effusion eq1: mean half-width,1.506722222222222,
+2_sensitivity,cardiomegaly+effusion eq1: half-width / control,0.037237076691491545,
+2_sensitivity,cardiomegaly+effusion eq1 5% deficit: per row,0.7491398823252516,
+2_sensitivity,"cardiomegaly+effusion eq1 5% deficit: criterion, classifiers correlated",0.42042521534297744,
+2_sensitivity,"cardiomegaly+effusion eq1 5% deficit: criterion, classifiers independent",0.3816455813794133,
+2_sensitivity,cardiomegaly+effusion eq1 10% deficit: per row,0.9995226911731852,
+2_sensitivity,"cardiomegaly+effusion eq1 10% deficit: criterion, classifiers correlated",0.9985687568819617,
+2_sensitivity,"cardiomegaly+effusion eq1 10% deficit: criterion, classifiers independent",0.9999938604930907,
+2_sensitivity,cardiomegaly+effusion eq2: observed relative difference,-0.09772917766007601,about -10%
+2_sensitivity,effusion+edema eq2: mean half-width,0.053027777777777785,0.053
+2_sensitivity,effusion+edema eq2: half-width / control,0.05150796731787741,about 5.1%
+2_sensitivity,effusion+edema eq2 5% deficit: per row,0.47712056073903214,
+2_sensitivity,"effusion+edema eq2 5% deficit: criterion, classifiers correlated",0.10861364699435623,3–14%
+2_sensitivity,"effusion+edema eq2 5% deficit: criterion, classifiers independent",0.03282815899425117,3–14%
+2_sensitivity,effusion+edema eq2 10% deficit: per row,0.9674984322924854,
+2_sensitivity,"effusion+edema eq2 10% deficit: criterion, classifiers correlated",0.905630019494882,>90%
+2_sensitivity,"effusion+edema eq2 10% deficit: criterion, classifiers independent",0.9749637805296041,>90%
+2_sensitivity,effusion+edema eq1: mean half-width,1.5609,
+2_sensitivity,effusion+edema eq1: half-width / control,0.036267120819854205,
+2_sensitivity,effusion+edema eq1 5% deficit: per row,0.7710084479207029,
+2_sensitivity,"effusion+edema eq1 5% deficit: criterion, classifiers correlated",0.45832907653636495,
+2_sensitivity,"effusion+edema eq1 5% deficit: criterion, classifiers independent",0.4376383350766387,
+2_sensitivity,effusion+edema eq1 10% deficit: per row,0.9997137766590428,
+2_sensitivity,"effusion+edema eq1 10% deficit: criterion, classifiers correlated",0.9991415757250827,
+2_sensitivity,"effusion+edema eq1 10% deficit: criterion, classifiers independent",0.9999977905884251,
+2_sensitivity,effusion+edema eq2: observed relative difference,0.052689763529780505,about 5.3%
+3_seed_level,control-withheld cardiomegaly+effusion eq2: seed means,"-0.132, -0.086, -0.043",
+3_seed_level,control-withheld cardiomegaly+effusion eq2: mean,-0.0871111111111111,
+3_seed_level,control-withheld cardiomegaly+effusion eq2: 95% CI low,-0.1987464815890815,
+3_seed_level,control-withheld cardiomegaly+effusion eq2: 95% CI high,0.024524259366859313,
+3_seed_level,control-withheld cardiomegaly+effusion eq1: seed means,"-2.076, -2.895, -0.544",
+3_seed_level,control-withheld cardiomegaly+effusion eq1: mean,-1.8387333333333336,
+3_seed_level,control-withheld cardiomegaly+effusion eq1: 95% CI low,-4.80296093989373,
+3_seed_level,control-withheld cardiomegaly+effusion eq1: 95% CI high,1.1254942732270623,
+3_seed_level,control-withheld effusion+edema eq2: seed means,"0.080, 0.028, 0.055","0.080, 0.028, 0.055"
+3_seed_level,control-withheld effusion+edema eq2: mean,0.05424444444444445,0.054
+3_seed_level,control-withheld effusion+edema eq2: 95% CI low,-0.009519678298373281,-0.010
+3_seed_level,control-withheld effusion+edema eq2: 95% CI high,0.11800856718726219,0.118
+3_seed_level,control-withheld effusion+edema eq1: seed means,"5.243, 1.054, 3.690",
+3_seed_level,control-withheld effusion+edema eq1: mean,3.3291222222222223,
+3_seed_level,control-withheld effusion+edema eq1: 95% CI low,-1.9309782580798696,
+3_seed_level,control-withheld effusion+edema eq1: 95% CI high,8.589222702524314,
+3_seed_level,control-random cardiomegaly+effusion eq2: seed means,"-0.054, 0.051, 0.027",
+3_seed_level,control-random cardiomegaly+effusion eq2: mean,0.00791111111111111,
+3_seed_level,control-random cardiomegaly+effusion eq2: 95% CI low,-0.12833528949362452,
+3_seed_level,control-random cardiomegaly+effusion eq2: 95% CI high,0.14415751171584676,
+3_seed_level,control-random cardiomegaly+effusion eq1: seed means,"-0.310, 3.158, 0.631",
+3_seed_level,control-random cardiomegaly+effusion eq1: mean,1.1595666666666666,
+3_seed_level,control-random cardiomegaly+effusion eq1: 95% CI low,-3.2948920106306403,
+3_seed_level,control-random cardiomegaly+effusion eq1: 95% CI high,5.614025343963974,
+3_seed_level,control-random effusion+edema eq2: seed means,"-0.084, 0.003, -0.053",
+3_seed_level,control-random effusion+edema eq2: mean,-0.04496666666666666,
+3_seed_level,control-random effusion+edema eq2: 95% CI low,-0.15395562748493902,
+3_seed_level,control-random effusion+edema eq2: 95% CI high,0.06402229415160568,
+3_seed_level,control-random effusion+edema eq1: seed means,"-1.185, 0.509, 0.178",
+3_seed_level,control-random effusion+edema eq1: mean,-0.16590000000000002,
+3_seed_level,control-random effusion+edema eq1: 95% CI low,-2.396003577441159,
+3_seed_level,control-random effusion+edema eq1: 95% CI high,2.064203577441159,
+4_random,"cardiomegaly+effusion: control-random, rows negative",3/9,
+4_random,"cardiomegaly+effusion: control-random, mean",0.00791111111111111,
+4_random,"cardiomegaly+effusion: control-withheld, rows positive",1/9,
+4_random,"cardiomegaly+effusion: control-withheld, mean",-0.0871111111111111,
+4_random,"cardiomegaly+effusion: random minus withheld (C_gen), mean",-0.09500545373849947,
+4_random,"effusion+edema: control-random, rows negative",8/9,8/9
+4_random,"effusion+edema: control-random, mean",-0.044966666666666676,-0.045
+4_random,"effusion+edema: control-withheld, rows positive",8/9,8/9
+4_random,"effusion+edema: control-withheld, mean",0.05424444444444444,0.054
+4_random,"effusion+edema: random minus withheld (C_gen), mean",0.09917576370488794,
+5_sweep,Spearman seeds 0 vs 1,0.9607142857142855,0.96–0.97
+5_sweep,Spearman seeds 0 vs 2,0.9571428571428571,0.96–0.97
+5_sweep,Spearman seeds 1 vs 2,0.9678571428571429,0.96–0.97
+5_sweep,max/min seed-mean ratio: edema+hernia,3.75,3.8
+5_sweep,max/min seed-mean ratio: edema+emphysema,3.5872483221476505,3.6
+5_sweep,max/min seed-mean ratio: edema+pneumothorax,1.9023809523809525,
+5_sweep,max/min seed-mean ratio: hernia+pneumothorax,1.743646408839779,
+5_sweep,"pair-mean C_gen, min",0.002777777777777778,0.003 (edema+hernia)
+5_sweep,"pair-mean C_gen, max",2.5785555555555555,2.58 (pneumothorax+emphysema)
+5_sweep,smallest single-finding marginal,0.198,0.20 (hernia)
+6_eq3,"cardiomegaly+effusion: R on test, min",2.177616643454039,2.2
+6_eq3,"cardiomegaly+effusion: R on test, max",2.696008035355564,2.7
+6_eq3,"effusion+edema: R on test, min",1.5321910958104794,
+6_eq3,"effusion+edema: R on test, max",1.9274594594594594,
+7_counts,train: n images,78468,"78,468"
+7_counts,train: cardiomegaly+effusion,741,741
+7_counts,train: cardiomegaly+edema,85,
+7_counts,train: cardiomegaly+emphysema,38,
+7_counts,train: effusion+edema,437,437
+7_counts,train: effusion+emphysema,265,
+7_counts,train: edema+emphysema,26,
+7_counts,val: n images,11219,"11,219"
+7_counts,val: cardiomegaly+effusion,90,90
+7_counts,val: cardiomegaly+edema,18,<30 expected
+7_counts,val: cardiomegaly+emphysema,2,<30 expected
+7_counts,val: effusion+edema,53,53
+7_counts,val: effusion+emphysema,28,28
+7_counts,val: edema+emphysema,1,<30 expected
