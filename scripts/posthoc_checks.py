@@ -265,7 +265,7 @@ try:
         ax.spines[s_].set_visible(False)
     os.makedirs(args.figdir, exist_ok=True)
     out = os.path.join(args.figdir, "fig2_relabelled.png")
-    fig.savefig(out, dpi=300, bbox_inches="tight"); print(f"  saved {out}")
+    fig.savefig(out, dpi=400, bbox_inches="tight"); print(f"  saved {out}")
 except Exception as e:
     print(f"  skipped: {e}")
 

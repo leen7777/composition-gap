@@ -1,0 +1,177 @@
+
+1. TABLE 1 — 'Eq. (4), neither label' column
+  [file] test: results/judge_baseline_test.csv
+  [file] val: results/judge_baseline_val.csv
+  -- test split: candidate poolings (which one reproduces the old 1.5/2.2/2.0/0.9/4.7?)
+  test cardiomegaly+effusion: mean of classifiers                        1.9320   paper: 1.5
+  test cardiomegaly+effusion: median                                     2.1020   
+  test cardiomegaly+effusion: pooled rates                               1.9375   
+  test effusion+edema: mean of classifiers                               2.5070   paper: 2.2
+  test effusion+edema: median                                            2.4050   
+  test effusion+edema: pooled rates                                      2.5123   
+  test effusion+pneumothorax: mean of classifiers                        1.9530   paper: 2.0
+  test effusion+pneumothorax: median                                     1.9140   
+  test effusion+pneumothorax: pooled rates                               1.9533   
+  test effusion+emphysema: mean of classifiers                           1.1353   paper: 0.9
+  test effusion+emphysema: median                                        1.1120   
+  test effusion+emphysema: pooled rates                                  1.1453   
+  test pneumothorax+emphysema: mean of classifiers                       4.4013   paper: 4.7
+  test pneumothorax+emphysema: median                                    4.4430   
+  test pneumothorax+emphysema: pooled rates                              4.4060   
+  -- val split: candidate poolings (which one reproduces the old 1.5/2.2/2.0/0.9/4.7?)
+  val cardiomegaly+effusion: mean of classifiers                         1.8130   paper: 1.5
+  val cardiomegaly+effusion: median                                      1.9140   
+  val cardiomegaly+effusion: pooled rates                                1.8142   
+  val effusion+edema: mean of classifiers                                2.3890   paper: 2.2
+  val effusion+edema: median                                             2.2490   
+  val effusion+edema: pooled rates                                       2.3914   
+  val effusion+pneumothorax: mean of classifiers                         2.1043   paper: 2.0
+  val effusion+pneumothorax: median                                      2.0300   
+  val effusion+pneumothorax: pooled rates                                2.1042   
+  val effusion+emphysema: mean of classifiers                            1.1743   paper: 0.9
+  val effusion+emphysema: median                                         1.0390   
+  val effusion+emphysema: pooled rates                                   1.1782   
+  val pneumothorax+emphysema: mean of classifiers                        4.7520   paper: 4.7
+  val pneumothorax+emphysema: median                                     4.6700   
+  val pneumothorax+emphysema: pooled rates                               4.7497   
+  -> If none reproduces the old values, they were not produced from these files; use 'mean of classifiers' on test (that is how every other Table 1 column is pooled).
+
+   Loading primary contrasts (Tables S5/S6)
+  [file] bootstrap deltas: results/bootstrap_delta.csv
+  [file] per-seed summary: results/summary_per_seed.csv
+  contrast values found: ['random', 'withheld']
+  rows: withheld / random                                                 18/18   paper: 18/18
+  effusion+edema eq2 control mean (recomputed)                           1.0295   paper: 1.030
+
+1b. EQUATION (1) DENOMINATOR: label prevalences or detected rates?
+  implied p_A*p_B, classifier 0                                          0.0181   
+  implied p_A*p_B, classifier 1                                          0.0176   
+  implied p_A*p_B, classifier 2                                          0.0178   
+  baseline_pApB_val in test_pair_rates.csv, classifier 0                 0.0025   
+  baseline_pApB_val in test_pair_rates.csv, classifier 1                 0.0025   
+  baseline_pApB_val in test_pair_rates.csv, classifier 2                 0.0025   
+  -> If the implied value (~0.018) differs from baseline_pApB_val (~0.0025, the label-prevalence product), equation (1) used classifier-detected rates. Then check calibrate_judge.py and fix the paper's wording.
+
+2. SENSITIVITY of the preregistered criterion (normal approximation, post hoc)
+  cardiomegaly+effusion eq2: mean half-width                             0.0450   
+  cardiomegaly+effusion eq2: half-width / control                        0.0505   
+  cardiomegaly+effusion eq2 5% deficit: per row                          0.4924   
+  cardiomegaly+effusion eq2 5% deficit: criterion, classifiers correlated         0.1194   
+  cardiomegaly+effusion eq2 5% deficit: criterion, classifiers independent         0.0394   
+  cardiomegaly+effusion eq2 10% deficit: per row                         0.9727   
+  cardiomegaly+effusion eq2 10% deficit: criterion, classifiers correlated         0.9203   
+  cardiomegaly+effusion eq2 10% deficit: criterion, classifiers independent         0.9819   
+  cardiomegaly+effusion eq1: mean half-width                             1.5067   
+  cardiomegaly+effusion eq1: half-width / control                        0.0372   
+  cardiomegaly+effusion eq1 5% deficit: per row                          0.7491   
+  cardiomegaly+effusion eq1 5% deficit: criterion, classifiers correlated         0.4204   
+  cardiomegaly+effusion eq1 5% deficit: criterion, classifiers independent         0.3816   
+  cardiomegaly+effusion eq1 10% deficit: per row                         0.9995   
+  cardiomegaly+effusion eq1 10% deficit: criterion, classifiers correlated         0.9986   
+  cardiomegaly+effusion eq1 10% deficit: criterion, classifiers independent         1.0000   
+  cardiomegaly+effusion eq2: observed relative difference               -0.0977   paper: about -10%
+  effusion+edema eq2: mean half-width                                    0.0530   paper: 0.053
+  effusion+edema eq2: half-width / control                               0.0515   paper: about 5.1%
+  effusion+edema eq2 5% deficit: per row                                 0.4771   
+  effusion+edema eq2 5% deficit: criterion, classifiers correlated         0.1086   paper: 3–14%
+  effusion+edema eq2 5% deficit: criterion, classifiers independent         0.0328   paper: 3–14%
+  effusion+edema eq2 10% deficit: per row                                0.9675   
+  effusion+edema eq2 10% deficit: criterion, classifiers correlated         0.9056   paper: >90%
+  effusion+edema eq2 10% deficit: criterion, classifiers independent         0.9750   paper: >90%
+  effusion+edema eq1: mean half-width                                    1.5609   
+  effusion+edema eq1: half-width / control                               0.0363   
+  effusion+edema eq1 5% deficit: per row                                 0.7710   
+  effusion+edema eq1 5% deficit: criterion, classifiers correlated         0.4583   
+  effusion+edema eq1 5% deficit: criterion, classifiers independent         0.4376   
+  effusion+edema eq1 10% deficit: per row                                0.9997   
+  effusion+edema eq1 10% deficit: criterion, classifiers correlated         0.9991   
+  effusion+edema eq1 10% deficit: criterion, classifiers independent         1.0000   
+  effusion+edema eq2: observed relative difference                       0.0527   paper: about 5.3%
+
+3. SEED-LEVEL analysis (classifier-averaged difference per seed; t-interval, df = 2)
+  control-withheld cardiomegaly+effusion eq2: seed means         -0.132, -0.086, -0.043   
+  control-withheld cardiomegaly+effusion eq2: mean                      -0.0871   
+  control-withheld cardiomegaly+effusion eq2: 95% CI low                -0.1987   
+  control-withheld cardiomegaly+effusion eq2: 95% CI high                0.0245   
+  control-withheld cardiomegaly+effusion eq1: seed means         -2.076, -2.895, -0.544   
+  control-withheld cardiomegaly+effusion eq1: mean                      -1.8387   
+  control-withheld cardiomegaly+effusion eq1: 95% CI low                -4.8030   
+  control-withheld cardiomegaly+effusion eq1: 95% CI high                1.1255   
+  control-withheld effusion+edema eq2: seed means                0.080, 0.028, 0.055   paper: 0.080, 0.028, 0.055
+  control-withheld effusion+edema eq2: mean                              0.0542   paper: 0.054
+  control-withheld effusion+edema eq2: 95% CI low                       -0.0095   paper: -0.010
+  control-withheld effusion+edema eq2: 95% CI high                       0.1180   paper: 0.118
+  control-withheld effusion+edema eq1: seed means                5.243, 1.054, 3.690   
+  control-withheld effusion+edema eq1: mean                              3.3291   
+  control-withheld effusion+edema eq1: 95% CI low                       -1.9310   
+  control-withheld effusion+edema eq1: 95% CI high                       8.5892   
+  control-random cardiomegaly+effusion eq2: seed means           -0.054, 0.051, 0.027   
+  control-random cardiomegaly+effusion eq2: mean                         0.0079   
+  control-random cardiomegaly+effusion eq2: 95% CI low                  -0.1283   
+  control-random cardiomegaly+effusion eq2: 95% CI high                  0.1442   
+  control-random cardiomegaly+effusion eq1: seed means           -0.310, 3.158, 0.631   
+  control-random cardiomegaly+effusion eq1: mean                         1.1596   
+  control-random cardiomegaly+effusion eq1: 95% CI low                  -3.2949   
+  control-random cardiomegaly+effusion eq1: 95% CI high                  5.6140   
+  control-random effusion+edema eq2: seed means                  -0.084, 0.003, -0.053   
+  control-random effusion+edema eq2: mean                               -0.0450   
+  control-random effusion+edema eq2: 95% CI low                         -0.1540   
+  control-random effusion+edema eq2: 95% CI high                         0.0640   
+  control-random effusion+edema eq1: seed means                  -1.185, 0.509, 0.178   
+  control-random effusion+edema eq1: mean                               -0.1659   
+  control-random effusion+edema eq1: 95% CI low                         -2.3960   
+  control-random effusion+edema eq1: 95% CI high                         2.0642   
+
+4. RANDOM ABLATION vs WITHHELD (eq. 2)
+  cardiomegaly+effusion: control-random, rows negative                      3/9   
+  cardiomegaly+effusion: control-random, mean                            0.0079   
+  cardiomegaly+effusion: control-withheld, rows positive                    1/9   
+  cardiomegaly+effusion: control-withheld, mean                         -0.0871   
+  cardiomegaly+effusion: random minus withheld (C_gen), mean            -0.0950   
+  effusion+edema: control-random, rows negative                             8/9   paper: 8/9
+  effusion+edema: control-random, mean                                  -0.0450   paper: -0.045
+  effusion+edema: control-withheld, rows positive                           8/9   paper: 8/9
+  effusion+edema: control-withheld, mean                                 0.0542   paper: 0.054
+  effusion+edema: random minus withheld (C_gen), mean                    0.0992   
+
+5. EXPLORATORY 15-pair sweep: rank consistency across seeds
+  [file] sweep: ['results/independence_sweep_s0.csv', 'results/independence_sweep_s1.csv', 'results/independence_sweep_s2.csv']
+  Spearman seeds 0 vs 1                                                  0.9607   paper: 0.96–0.97
+  Spearman seeds 0 vs 2                                                  0.9571   paper: 0.96–0.97
+  Spearman seeds 1 vs 2                                                  0.9679   paper: 0.96–0.97
+  max/min seed-mean ratio: edema+hernia                                  3.7500   paper: 3.8
+  max/min seed-mean ratio: edema+emphysema                               3.5872   paper: 3.6
+  max/min seed-mean ratio: edema+pneumothorax                            1.9024   
+  max/min seed-mean ratio: hernia+pneumothorax                           1.7436   
+  pair-mean C_gen, min                                                   0.0028   paper: 0.003 (edema+hernia)
+  pair-mean C_gen, max                                                   2.5786   paper: 2.58 (pneumothorax+emphysema)
+  smallest single-finding marginal                                       0.1980   paper: 0.20 (hernia)
+
+6. EQUATION (3) re-referenced to the test split (S11)
+  cardiomegaly+effusion: R on test, min                                  2.1776   paper: 2.2
+  cardiomegaly+effusion: R on test, max                                  2.6960   paper: 2.7
+  effusion+edema: R on test, min                                         1.5322   
+  effusion+edema: R on test, max                                         1.9275   
+
+7. VALIDATION CO-OCCURRENCE COUNTS for pair selection (needs medmnist)
+Using downloaded and verified file: /SLURM/home/slurm_s202359170/.medmnist/chestmnist.npz
+  train: n images                                                         78468   paper: 78,468
+  train: cardiomegaly+effusion                                              741   paper: 741
+  train: cardiomegaly+edema                                                  85   
+  train: cardiomegaly+emphysema                                              38   
+  train: effusion+edema                                                     437   paper: 437
+  train: effusion+emphysema                                                 265   
+  train: edema+emphysema                                                     26   
+Using downloaded and verified file: /SLURM/home/slurm_s202359170/.medmnist/chestmnist.npz
+  val: n images                                                           11219   paper: 11,219
+  val: cardiomegaly+effusion                                                 90   paper: 90
+  val: cardiomegaly+edema                                                    18   paper: <30 expected
+  val: cardiomegaly+emphysema                                                 2   paper: <30 expected
+  val: effusion+edema                                                        53   paper: 53
+  val: effusion+emphysema                                                    28   paper: 28
+  val: edema+emphysema                                                        1   paper: <30 expected
+
+8. FIGURE 2 relabelled
+  saved figures/fig2_relabelled.png
+
+Saved results/posthoc_checks.csv. Compare 'computed' with 'quoted_in_paper'; any mismatch means the paper text should change.
